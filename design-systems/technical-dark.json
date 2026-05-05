@@ -1,0 +1,73 @@
+{
+  "id": "technical-dark",
+  "name": "Technical Dark",
+  "description": "技術工程風格，適合 AI、軟體架構、程式教學",
+  "tags": [
+    "技術",
+    "AI",
+    "軟體",
+    "工程",
+    "程式"
+  ],
+  "colors": {
+    "primary": "0F172A",
+    "secondary": "1E293B",
+    "accent": "3B82F6",
+    "accentAlt": "10B981",
+    "success": "22C55E",
+    "warning": "F59E0B",
+    "danger": "EF4444",
+    "text": "F8FAFC",
+    "textMuted": "94A3B8",
+    "background": "0F172A",
+    "surface": "1E293B",
+    "surfaceAlt": "334155"
+  },
+  "fonts": {
+    "title": {
+      "family": "微軟正黑體",
+      "fallback": "",
+      "sizes": {
+        "hero": 50,
+        "h1": 38,
+        "h2": 30,
+        "h3": 22
+      }
+    },
+    "body": {
+      "family": "微軟正黑體",
+      "fallback": "",
+      "sizes": {
+        "large": 16,
+        "normal": 14,
+        "small": 12
+      }
+    }
+  },
+  "spacing": {
+    "pageMargin": 0.5,
+    "cardPadding": 0.3,
+    "elementGap": 0.25,
+    "sectionGap": 0.55
+  },
+  "effects": {
+    "cardShadow": true,
+    "shadowOpacity": 0.3,
+    "shadowBlur": 12,
+    "shadowOffset": 4,
+    "roundedCorners": false,
+    "accentLine": true,
+    "gradientAccent": false
+  },
+  "layouts": {
+    "header": {
+      "height": 0.9,
+      "showLine": true,
+      "lineColor": "accent"
+    },
+    "footer": {
+      "height": 0.35,
+      "showYear": false
+    }
+  }
+}

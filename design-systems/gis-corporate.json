@@ -1,0 +1,90 @@
+{
+  "id": "gis-corporate",
+  "name": "GIS 企業風格",
+  "description": "基於你現有 PPT 母片的企業風格，使用微軟正黑體，適合正式報告",
+  "tags": [
+    "企業",
+    "報告",
+    "正式",
+    "GIS"
+  ],
+  "colors": {
+    "primary": "333399",
+    "secondary": "2D2D8A",
+    "accent": "009999",
+    "accentAlt": "BBE0E3",
+    "success": "10B981",
+    "warning": "F5A623",
+    "danger": "E85D4C",
+    "text": "000000",
+    "textMuted": "666666",
+    "background": "FFFFFF",
+    "surface": "FFFFFF",
+    "surfaceAlt": "F5F5F5",
+    "white": "FFFFFF",
+    "lightBlue": "BBE0E3",
+    "darkBlue": "333399"
+  },
+  "fonts": {
+    "title": {
+      "family": "微軟正黑體",
+      "fallback": "",
+      "sizes": {
+        "hero": 44,
+        "h1": 36,
+        "h2": 28,
+        "h3": 22
+      }
+    },
+    "body": {
+      "family": "微軟正黑體",
+      "fallback": "",
+      "sizes": {
+        "large": 18,
+        "normal": 14,
+        "small": 12
+      }
+    }
+  },
+  "spacing": {
+    "pageMargin": 0.5,
+    "cardPadding": 0.25,
+    "elementGap": 0.2,
+    "sectionGap": 0.5
+  },
+  "effects": {
+    "cardShadow": true,
+    "shadowOpacity": 0.15,
+    "shadowBlur": 8,
+    "shadowOffset": 3,
+    "roundedCorners": false,
+    "accentLine": true,
+    "gradientAccent": false
+  },
+  "layouts": {
+    "header": {
+      "height": 0.9,
+      "showLine": false,
+      "lineColor": "accent"
+    },
+    "footer": {
+      "height": 0.35,
+      "showYear": false
+    }
+  },
+  "master": {
+    "backgroundImage": "../assets/master-bg.jpeg",
+    "titlePosition": {
+      "x": 0.5,
+      "y": 0.25,
+      "w": 9,
+      "h": 0.9
+    },
+    "bodyPosition": {
+      "x": 0.5,
+      "y": 1.35,
+      "w": 9,
+      "h": 3.5
+    }
+  }
+}

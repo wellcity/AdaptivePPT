@@ -1,0 +1,73 @@
+{
+  "id": "creative-gradient",
+  "name": "Creative Gradient",
+  "description": "創意漸層風格，適合產品發表、行銷素材、品牌簡報",
+  "tags": [
+    "創意",
+    "行銷",
+    "產品",
+    "品牌",
+    "漸層"
+  ],
+  "colors": {
+    "primary": "6366F1",
+    "secondary": "8B5CF6",
+    "accent": "EC4899",
+    "accentAlt": "F97316",
+    "success": "10B981",
+    "warning": "FBBF24",
+    "danger": "EF4444",
+    "text": "FFFFFF",
+    "textMuted": "E0E7FF",
+    "background": "0F0F23",
+    "surface": "1A1A2E",
+    "surfaceAlt": "252540"
+  },
+  "fonts": {
+    "title": {
+      "family": "微軟正黑體",
+      "sizes": {
+        "hero": 54,
+        "h1": 40,
+        "h2": 30,
+        "h3": 22
+      },
+      "fallback": ""
+    },
+    "body": {
+      "family": "微軟正黑體",
+      "sizes": {
+        "large": 17,
+        "normal": 14,
+        "small": 12
+      },
+      "fallback": ""
+    }
+  },
+  "spacing": {
+    "pageMargin": 0.55,
+    "cardPadding": 0.35,
+    "elementGap": 0.3,
+    "sectionGap": 0.6
+  },
+  "effects": {
+    "cardShadow": true,
+    "shadowOpacity": 0.25,
+    "shadowBlur": 14,
+    "shadowOffset": 5,
+    "roundedCorners": true,
+    "accentLine": false,
+    "gradientAccent": true
+  },
+  "layouts": {
+    "header": {
+      "height": 0,
+      "showLine": false,
+      "lineColor": "accent"
+    },
+    "footer": {
+      "height": 0,
+      "showYear": false
+    }
+  }
+}

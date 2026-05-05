@@ -1,0 +1,111 @@
+/**
+ * Hermes Agent Tool Definition for AdaptivePPT
+ * 
+ * 這個檔案定義了如何讓 Hermes Agent 叫用 AdaptivePPT
+ * 
+ * 放置位置：~/.hermes/tools/adaptive-ppt-tool.json
+ * 
+ * Hermes 會自動發現並載入這個工具定義
+ */
+
+{
+  "name": "adaptive_ppt",
+  "description": "Generate professional PowerPoint presentations with AI-adaptive design. Automatically selects appropriate design systems and layouts based on content.",
+  "category": "productivity",
+  "examples": [
+    {
+      "prompt": "幫我做一個關於 AI Agent 的介紹簡報",
+      "input": {
+        "title": "AI Agent 介紹",
+        "sections": [
+          { "type": "章節封面", "title": "AI Agent 介紹" },
+          { "type": "概念", "title": "什麼是 AI Agent？", "content": "AI Agent 是..." },
+          { "type": "特色", "title": "核心能力", "items": [] },
+          { "type": "總結", "title": "總結", "bullets": [] }
+        ]
+      }
+    }
+  ],
+  "schema": {
+    "input": {
+      "type": "object",
+      "properties": {
+        "title": { "type": "string", "description": "簡報標題" },
+        "subtitle": { "type": "string", "description": "副標題" },
+        "sections": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "type": {
+                "type": "string",
+                "enum": ["章節封面", "概念", "特色", "步驟", "統計", "圖表", "架構圖", "對比", "總結"],
+                "description": "章節類型"
+              },
+              "title": { "type": "string", "description": "標題" },
+              "content": { "type": "string", "description": "文字內容" },
+              "items": {
+                "type": "array",
+                "description": "項目列表",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "title": { "type": "string" },
+                    "desc": { "type": "string" },
+                    "icon": { "type": "string" },
+                    "color": { "type": "string" }
+                  }
+                }
+              },
+              "steps": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "num": { "type": "string" },
+                    "title": { "type": "string" },
+                    "desc": { "type": "string" }
+                  }
+                }
+              },
+              "stats": {
+                "type": "array",
+                "items": {
+                  "type": "object",
+                  "properties": {
+                    "value": { "type": "string" },
+                    "label": { "type": "string" },
+                    "desc": { "type": "string" }
+                  }
+                }
+              },
+              "bullets": { "type": "array", "items": { "type": "string" } },
+              "cta": { "type": "string" }
+            }
+          }
+        }
+      },
+      "required": ["sections"]
+    },
+    "theme": {
+      "type": "string",
+      "enum": ["technical-dark", "midnight-executive", "warm-corporate", "minimal-light", "creative-gradient"],
+      "description": "設計系統"
+    },
+    "output_path": {
+      "type": "string",
+      "description": "輸出檔案路徑"
+    },
+    "dry_run": {
+      "type": "boolean",
+      "description": "只分析不生成"
+    }
+  },
+  "invocation": {
+    "command": "node",
+    "args": ["${TOOL_PATH}/tools/hermes-cli.js", "--input", "${INPUT}", "--output", "${OUTPUT_PATH}"],
+    "env": {
+      "ADAPTIVEPPT_DIR": "/mnt/c/WORK/AdaptivePPT"
+    }
+  }
+}

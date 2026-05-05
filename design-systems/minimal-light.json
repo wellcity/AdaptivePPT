@@ -1,0 +1,73 @@
+{
+  "id": "minimal-light",
+  "name": "Minimal Light",
+  "description": "極簡清新風格，適合創意提案、設計展示、極簡報告",
+  "tags": [
+    "極簡",
+    "創意",
+    "設計",
+    "清新"
+  ],
+  "colors": {
+    "primary": "FFFFFF",
+    "secondary": "FAFAFA",
+    "accent": "18181B",
+    "accentAlt": "71717A",
+    "success": "22C55E",
+    "warning": "EAB308",
+    "danger": "EF4444",
+    "text": "18181B",
+    "textMuted": "71717A",
+    "background": "FFFFFF",
+    "surface": "FAFAFA",
+    "surfaceAlt": "F4F4F5"
+  },
+  "fonts": {
+    "title": {
+      "family": "微軟正黑體",
+      "sizes": {
+        "hero": 54,
+        "h1": 42,
+        "h2": 32,
+        "h3": 24
+      },
+      "fallback": ""
+    },
+    "body": {
+      "family": "微軟正黑體",
+      "sizes": {
+        "large": 16,
+        "normal": 14,
+        "small": 11
+      },
+      "fallback": ""
+    }
+  },
+  "spacing": {
+    "pageMargin": 0.8,
+    "cardPadding": 0.4,
+    "elementGap": 0.35,
+    "sectionGap": 0.7
+  },
+  "effects": {
+    "cardShadow": false,
+    "shadowOpacity": 0,
+    "shadowBlur": 0,
+    "shadowOffset": 0,
+    "roundedCorners": false,
+    "accentLine": false,
+    "gradientAccent": false,
+    "borderOnly": true
+  },
+  "layouts": {
+    "header": {
+      "height": 0,
+      "showLine": false,
+      "lineColor": "accent"
+    },
+    "footer": {
+      "height": 0.3,
+      "showYear": false
+    }
+  }
+}

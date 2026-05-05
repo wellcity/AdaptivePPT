@@ -1,0 +1,32 @@
+{
+  "name": "adaptiveppt",
+  "version": "1.0.0",
+  "description": "AI-Adaptive PPT Generation System",
+  "main": "main.js",
+  "directories": {
+    "example": "examples"
+  },
+  "scripts": {
+    "start": "node main.js",
+    "api": "node api-server.js",
+    "mcp": "node mcp-server.js",
+    "cli": "node hermes-cli.js",
+    "test": "node main.js --input examples/sample-architecture.json --output examples/output/test-final.pptx --no-llm"
+  },
+  "keywords": [
+    "pptxgenjs",
+    "powerpoint",
+    "presentation",
+    "ai-design"
+  ],
+  "author": "Bruce Hung",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "pptxgenjs": "^4.0.1",
+    "react": "^19.2.5",
+    "react-dom": "^19.2.5",
+    "react-icons": "^5.6.0",
+    "sharp": "^0.34.5"
+  }
+}

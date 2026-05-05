@@ -1,0 +1,71 @@
+{
+  "id": "midnight-executive",
+  "name": "Midnight Executive",
+  "description": "企業商務風格，適合高階管理、商務提案、年度報告",
+  "tags": [
+    "商務",
+    "企業",
+    "管理"
+  ],
+  "colors": {
+    "primary": "1E2761",
+    "secondary": "2E4A8F",
+    "accent": "0078D4",
+    "accentAlt": "00B4D8",
+    "success": "10B981",
+    "warning": "F5A623",
+    "danger": "E85D4C",
+    "text": "FFFFFF",
+    "textMuted": "CADCFC",
+    "background": "0D1B3E",
+    "surface": "FFFFFF",
+    "surfaceAlt": "F5F7FA"
+  },
+  "fonts": {
+    "title": {
+      "family": "微軟正黑體",
+      "fallback": "",
+      "sizes": {
+        "hero": 52,
+        "h1": 40,
+        "h2": 32,
+        "h3": 24
+      }
+    },
+    "body": {
+      "family": "微軟正黑體",
+      "fallback": "",
+      "sizes": {
+        "large": 18,
+        "normal": 14,
+        "small": 12
+      }
+    }
+  },
+  "spacing": {
+    "pageMargin": 0.5,
+    "cardPadding": 0.3,
+    "elementGap": 0.25,
+    "sectionGap": 0.6
+  },
+  "effects": {
+    "cardShadow": true,
+    "shadowOpacity": 0.22,
+    "shadowBlur": 10,
+    "shadowOffset": 4,
+    "roundedCorners": false,
+    "accentLine": true,
+    "gradientAccent": false
+  },
+  "layouts": {
+    "header": {
+      "height": 1.1,
+      "showLine": true,
+      "lineColor": "accent"
+    },
+    "footer": {
+      "height": 0.4,
+      "showYear": true
+    }
+  }
+}

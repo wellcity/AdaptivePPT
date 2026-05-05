@@ -1,0 +1,72 @@
+{
+  "id": "warm-corporate",
+  "name": "Warm Corporate",
+  "description": "溫暖專業風格，適合教育訓練、人文課程、內部分享",
+  "tags": [
+    "教育",
+    "訓練",
+    "人文",
+    "溫暖"
+  ],
+  "colors": {
+    "primary": "8B4513",
+    "secondary": "A0522D",
+    "accent": "D2691E",
+    "accentAlt": "CD853F",
+    "success": "2E8B57",
+    "warning": "DAA520",
+    "danger": "B22222",
+    "text": "2F2F2F",
+    "textMuted": "5A5A5A",
+    "background": "FDF5E6",
+    "surface": "FFFFFF",
+    "surfaceAlt": "FAF0E6"
+  },
+  "fonts": {
+    "title": {
+      "family": "微軟正黑體",
+      "sizes": {
+        "hero": 48,
+        "h1": 36,
+        "h2": 28,
+        "h3": 22
+      },
+      "fallback": ""
+    },
+    "body": {
+      "family": "微軟正黑體",
+      "sizes": {
+        "large": 18,
+        "normal": 14,
+        "small": 12
+      },
+      "fallback": ""
+    }
+  },
+  "spacing": {
+    "pageMargin": 0.6,
+    "cardPadding": 0.35,
+    "elementGap": 0.3,
+    "sectionGap": 0.65
+  },
+  "effects": {
+    "cardShadow": true,
+    "shadowOpacity": 0.15,
+    "shadowBlur": 8,
+    "shadowOffset": 3,
+    "roundedCorners": true,
+    "accentLine": false,
+    "gradientAccent": false
+  },
+  "layouts": {
+    "header": {
+      "height": 0.9,
+      "showLine": false,
+      "lineColor": "accent"
+    },
+    "footer": {
+      "height": 0.35,
+      "showYear": true
+    }
+  }
+}
